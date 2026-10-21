@@ -1,35 +1,46 @@
-# Library-Management-Mobile-Application
-A simple Android-based Library Management Application developed in Java using Android Studio.
-The application helps manage books in a library by allowing users to add, update, delete, and view books while also managing user accounts and settings.
+# Library Management Mobile Application
 
-*/ Features
+## Overview
 
-* User Authentication -
-Sign Up -
-Login -
-Forgot Password
+A native Android project demonstrating UI screens for a library-management application. These screens are UI prototypes; the inspected activity classes primarily load layouts. Working authentication, book CRUD, database persistence, and network integration have not been implemented.
 
-* Book Management -
-Add new books -
-Update book details -
-Delete books -
-View book inventory 
+## Features and Screens
 
-* Account Management -
-Change name -
-Change email -
-Manage user settings
+- Login and sign-up screens
+- Book inventory
+- Add, update, and delete book forms
+- Account settings, including name and email
+- Feedback, About, and settings screens
+- Splash screen
 
-* Additional Screens - 
-Splash Screen -
-Home Dashboard -
-About Us page -
-Feedback system -
-Settings menu
+These are prototype screens and intended flows. They do not represent completed application functionality.
 
-* Technologies Used -
-Java -
-Android Studio -
-Gradle Build System
-XML Layouts
-Android SDK   
+## Technology Stack
+
+- Java
+- Android XML layouts
+- AndroidX AppCompat
+- Material Components
+- ConstraintLayout
+- Gradle Kotlin DSL
+
+## Requirements
+
+- Android Studio
+- JDK 17
+- Android SDK Platform 33
+- Minimum Android SDK: API 24
+- Android Gradle Plugin 8.1.2
+- Gradle wrapper 8.0
+
+## Current Limitations
+
+The inspected activity classes primarily load layouts. Authentication, book CRUD, database persistence, and network integration are not implemented. The application ID and app display name still use Android template values.
+
+## Testing
+
+Example unit and instrumentation tests are present. No test results are claimed here.
+
+## License
+
+No license has been selected yet.
