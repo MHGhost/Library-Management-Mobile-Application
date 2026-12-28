@@ -45,5 +45,20 @@ Example unit and instrumentation tests are present. No test results are claimed 
 
 No license has been selected yet.
 
-**#Flutter Internship**
+##Flutter Internship
 start of internship
+
+## git branching practice
+
+this section added using a feature branch.
+
+### command practiced
+
+-git branch 
+-git push
+-code .
+-git add 
+-git commit
+-git switch
+-git status
+-git add
